@@ -1,25 +1,34 @@
-# Linking
-Linking should follow the standard syntax of `[Title](url)`. It should look like this: [Link](https://example.com).
+# Links
+Linking should follow the standard syntax of `[Title](url)`.
 
-## Linking to sections
-Section links should include the section title in the display text, separated by a section sign and a non-breaking space on the right: `[Title § Section](url#section)`. It should look like this: [Example § Section](https://example.com#section).
+It should look like this: [Link](https://example.com)
 
-## Linking to subpages
-Subpage or inner links should include the main and subpage titles in the display text, separated by an arrow and a non-breaking space on the right: `[Title → Subpage](url)`. It should look like this: [Example → Subpage](https://example.com).
+Most of the time, you should include both the site name and the page title in the text portion of the link markup: `[Website: Page](url)`.
 
-## Linking footnotes
-To cite a footnotes, use `[^N]`, where `N` is a positive integer. It should look like this: [^1].
+It should look like this: [Website: Page](https://example.com).
 
-To explain a footnote, use `[^N]: text`.
+## Subpages / topics
+Subpage or inner links should include the main and subpage titles in the display text, separated by a right-pointing arrow and a non-breaking space on the right: `[Page → Subpage](url)`.
 
-## Linking sources
-When using extracts from sources, use HTML markup to allow for indents:
-```
-> Extracted text here.
-<dl><dd>⨽ Taken from <a href="url">Text</a></dd></dl>
-```
+This uses the Unicode characters **U+2191** (`→`) "Rightwards Arrow" and **U+00A0** (` `) "Non-Breaking Space".
 
-It should look like this:
+It should look like this: [Page → Subpage](https://example.com).
 
-> **Number theory** (or **arithmetic** or **higher arithmetic** in older usage) is a branch of pure mathematics devoted primarily to the study of the integers and arithmetic functions.
-<dd>⨽ Taken from <a href="https://en.wikipedia.org/wiki/Number_theory">Wikipedia: Number theory</a></dd>
+## Sections
+Section links should include the section title in the display text, separated by a section sign and a non-breaking space on the right: `[Page § Section](url#section)`.
+
+This uses the Unicode characters **U+00A7** (`§`) "Section Sign" and **U+00A0** (` `) "Non-Breaking Space".
+
+It should look like this: [Page § Section](https://example.com#section).
+
+## Full markup
+The full link markup is: `\[[Website: ]Page[ → Subpage][ § Section]\](URL[#SectionURL])`.
+
+## Examples
+Examples:
+
+[Wikipedia: Shoegaze § History](https://en.wikipedia.org/wiki/Shoegaze#History)
+> `[Wikipedia: Shoegaze § History](https://en.wikipedia.org/wiki/Shoegaze#History)`
+
+[GitHub: thatgaypigeon → standards § Usage](https://github.com/thatgaypigeon/standards#usage)
+> `[GitHub: thatgaypigeon → standards § Usage](https://github.com/thatgaypigeon/standards#usage)`
